@@ -40,3 +40,9 @@ From this repository, with no extra download:
 git clone https://github.com/LIJIAMAN57/data-science-project.git
 cd data-science-project
 python3 analysis.py
+
+## Classmate feedback
+
+- Feedback: 你的作品集结构清晰、重点突出（明确了研究问题、核心发现与数据局限性），建议补充更多独立项目并附上可视化交互演示，让“教学分析/数据科学”背景的优势更加立体。
+- What I changed: Added an interactive-demo link on the portfolio page to the existing Bokeh notebook, which filters the scatter plot by the maximum number of athletes and the maximum medal-flag sum.
+- Commit: 6121d81cf9e440f288670d1440579267c02ae52f
